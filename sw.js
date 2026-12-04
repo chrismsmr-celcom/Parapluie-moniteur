@@ -1,4 +1,4 @@
-const CACHE_NAME = 'moniteo-cache-v2'; // On change le nom pour forcer la mise à jour
+const CACHE_NAME = 'moniteo-cache-v3'; // On change le nom pour forcer la mise à jour
 const ASSETS_TO_CACHE = [
     './', // Cache la racine (index.html par défaut)
     'index.html',
@@ -10,7 +10,9 @@ const ASSETS_TO_CACHE = [
     'reporting.html',
     'history.html',
     'setting.html',
-    'UI/style.css', // Vérifie bien que le dossier est 'UI' (majuscules incluses)
+    'UI/style.css',
+    'UI/modern.css',
+    'clients.html', // Vérifie bien que le dossier est 'UI' (majuscules incluses)
     'js/common.js',
     'js/auth-check.js',
     'js/offline-manager.js',
